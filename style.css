@@ -1,0 +1,140 @@
+body {
+    font-family: 'Poppins', sans-serif !important;
+    background-color: #f7f7f9; /* Abu-abu Sangat Muda */
+    padding-bottom: 50px; 
+}
+
+.hidden-view {
+    display: none !important;
+}
+
+/* --- LOGO TEXT (Header) --- */
+.logo-text {
+    color: #6a1b9a !important; /* Ungu Tua */
+    font-weight: 700 !important;
+}
+header {
+    border-bottom: 3px solid #6a1b9a !important; /* Border Ungu */
+}
+
+/* --- CUSTOM PRIMARY BUTTON (Ungu Solid dengan Shadow) --- */
+.custom-btn-primary {
+    background: linear-gradient(45deg, #8a2be2, #9c27b0) !important; /* Gradasi Ungu */
+    border: none !important;
+    color: white !important;
+    font-weight: 600 !important;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.custom-btn-primary:hover {
+    box-shadow: 0 4px 15px rgba(138, 43, 226, 0.4) !important;
+    transform: translateY(-2px);
+    background: linear-gradient(45deg, #9c27b0, #6a1b9a) !important;
+}
+
+/* --- MAIN NAV BUTTONS (Outline Ungu) --- */
+.main-nav-btn {
+    color: #6a1b9a !important;
+    border-color: #6a1b9a !important;
+}
+.main-nav-btn:hover {
+    background-color: #f3e5f5 !important;
+}
+.btn-outline-danger {
+    color: #9c27b0 !important;
+    border-color: #9c27b0 !important;
+}
+.btn-outline-danger:hover {
+    background-color: #9c27b0 !important;
+    color: white !important;
+}
+
+/* ------------------------------------------------------------------- */
+/* LOGIN LAYOUT (Minimalis) */
+/* ------------------------------------------------------------------- */
+#login-view {
+    min-height: 80vh; 
+}
+
+.login-container {
+    display: flex;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1); 
+    max-width: 1300px;
+    overflow: hidden;
+}
+
+.login-illustration {
+    background-color: #e1f1fe; /* Biru Muda */
+}
+
+.login-content {
+    padding: 40px;
+    max-width: 450px;
+}
+
+.login-faq {
+    border-left: 5px solid #9c27b0 !important; /* Garis Ungu Muda */
+    background-color: #f9f7ff !important; 
+    border-radius: 8px !important;
+}
+
+/* --- OVERRIDES FORM --- */
+.form-control:focus {
+    border-color: #9c27b0 !important;
+    box-shadow: 0 0 0 0.25rem rgba(156, 39, 176, 0.25) !important; /* Shadow Ungu */
+}
+
+/* --- STATUS COLORS (Untuk Tabel) --- */
+.data-table .status-menunggu { 
+    color: #d89000; 
+    background-color: #fffde1; 
+} 
+.data-table .status-diproses { 
+    color: #6a1b9a; /* Ungu Primary */
+    background-color: #f5f0ff; 
+} 
+.data-table .status-selesai { 
+    color: #1e7e34; 
+    background-color: #e6ffe6; 
+} 
+.data-table .status-ditolak { 
+    color: #dc3545; 
+    background-color: #fff0f0; 
+} 
+
+/* --- FAQ ITEM --- */
+.faq-item {
+    border-left: 5px solid #9c27b0 !important;
+    background-color: #ffffff !important;
+    border-radius: 8px !important;
+    padding: 15px;
+    margin-bottom: 10px;
+    box-shadow: none !important;
+}
+.faq-item h4 {
+    color: #6a1b9a !important;
+}
+
+/* --- ADMIN TABS (Outline Ungu) --- */
+.admin-tabs .btn-outline-primary {
+    color: #6a1b9a !important;
+    border-color: #6a1b9a !important;
+}
+.admin-tabs .active-tab,
+.admin-tabs .btn-outline-primary:hover {
+    background: linear-gradient(45deg, #8a2be2, #9c27b0) !important;
+    color: white !important;
+    border-color: #9c27b0 !important;
+}
+
+/* --- RESPONSIVENESS --- */
+@media (max-width: 992px) { 
+    .login-illustration {
+        display: none !important;
+    }
+    .login-container {
+        flex-direction: column;
+        max-width: 450px;
+    }
+}
